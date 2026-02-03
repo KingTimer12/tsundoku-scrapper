@@ -1,0 +1,12 @@
+[project]
+name = "tsundoku-scrapper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aspose-words>=26.1.0",
+    "beautifulsoup4>=4.14.3",
+    "requests>=2.32.5",
+    "weasyprint>=68.0",
+]
